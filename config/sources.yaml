@@ -1,0 +1,11 @@
+sources:
+  rss:
+    enabled: true
+    timeout_seconds: 10
+    urls:
+      - "https://www.mk.co.kr/rss/"
+      - "https://www.yna.co.kr/rss/economy.xml"
+      - "https://www.hankyung.com/feed/economy"
+      - "https://www.ft.com/rss/markets"
+      - "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"
+      - "https://www.cnbc.com/id/10001147/device/rss/rss.html"

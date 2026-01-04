@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets
+.env
+
+# Runtime data
+data/cache/
+data/charts/
+data/logs/
+
+# OS
+.DS_Store

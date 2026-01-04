@@ -1,0 +1,12 @@
+notify:
+  enabled: false
+  channels: []
+  email:
+    enabled: false
+    host: ""
+    port: 587
+    username: ""
+    from: ""
+    to: []
+    use_tls: true
+    password_env: ""

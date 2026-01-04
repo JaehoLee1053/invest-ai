@@ -1,0 +1,7 @@
+app:
+  name: invest_ai
+  version: "0.1.0"
+  data_dir: data
+  macro_csv_dir: data/cache/macro_csv
+logging:
+  level: INFO

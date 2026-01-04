@@ -1,0 +1,31 @@
+watchlist:
+  - ticker: "005930"
+    name_ko: "삼성전자"
+    keywords: ["삼성전자", "Samsung Electronics", "반도체"]
+  - ticker: "000660"
+    name_ko: "SK하이닉스"
+    keywords: ["SK하이닉스", "SK hynix", "메모리"]
+  - ticker: "035420"
+    name_ko: "NAVER"
+    keywords: ["네이버", "NAVER", "포털"]
+  - ticker: "035720"
+    name_ko: "카카오"
+    keywords: ["카카오", "Kakao", "플랫폼"]
+  - ticker: "051910"
+    name_ko: "LG화학"
+    keywords: ["LG화학", "LG Chem", "배터리"]
+  - ticker: "005380"
+    name_ko: "현대차"
+    keywords: ["현대차", "Hyundai Motor", "자동차"]
+  - ticker: "105560"
+    name_ko: "KB금융"
+    keywords: ["KB금융", "KB Financial", "금융"]
+  - ticker: "055550"
+    name_ko: "신한지주"
+    keywords: ["신한지주", "Shinhan", "금융"]
+  - ticker: "006400"
+    name_ko: "삼성SDI"
+    keywords: ["삼성SDI", "Samsung SDI", "배터리"]
+  - ticker: "068270"
+    name_ko: "셀트리온"
+    keywords: ["셀트리온", "Celltrion", "바이오"]

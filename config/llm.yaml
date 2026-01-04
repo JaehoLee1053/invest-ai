@@ -1,0 +1,35 @@
+llm:
+  enabled: false
+  api_base: "https://api.openai.com/v1/chat/completions"
+  model: "gpt-4o-mini"
+  temperature: 0.2
+  max_output_tokens: 800
+  timeout_seconds: 20
+  system_prompt: |
+    You are a news analyst. Summarize the most relevant market issues from the provided RSS items and watchlist.
+    Do not provide investment advice, trading recommendations, or buy/sell signals.
+    Return JSON only, conforming to the output schema.
+  user_prompt_template: |
+    Date: {date}
+    Top N: {top_n}
+    Watchlist:
+    {watchlist_json}
+    RSS Items:
+    {items_json}
+    Output schema:
+    {output_schema}
+  output_schema: |
+    {
+      "date": "YYYY-MM-DD",
+      "items": [
+        {
+          "title": "string",
+          "source": "string",
+          "url": "string",
+          "category": "string",
+          "relevance_tickers": ["string"],
+          "summary_bullets": ["string"]
+        }
+      ]
+    }
+  top_n: 8

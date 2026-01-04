@@ -1,0 +1,26 @@
+periods:
+  1d: 1
+  1w: 5
+  1m: 21
+indicators:
+  - key: usdk_rw
+    name: USD/KRW
+    csv: usdk_rw.csv
+  - key: us10y
+    name: US 10Y Yield
+    csv: us10y.csv
+  - key: wti
+    name: WTI Crude
+    csv: wti.csv
+  - key: spx
+    name: S&P 500
+    csv: spx.csv
+  - key: vix
+    name: VIX
+    csv: vix.csv
+  - key: kospi
+    name: KOSPI
+    csv: kospi.csv
+  - key: kosdaq
+    name: KOSDAQ
+    csv: kosdaq.csv
